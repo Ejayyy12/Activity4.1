@@ -1,0 +1,16 @@
+R_DEF: Internal format may change without notice
+local
+id btnGo
+id etNumber
+id recycler
+id tvDetail
+id tvTitle
+layout activity_detail
+layout activity_list
+layout activity_main
+string app_name
+string enter_number
+string go
+string items_title
+string you_clicked
+style Theme.MyApp

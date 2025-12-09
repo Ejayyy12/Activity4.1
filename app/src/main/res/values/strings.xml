@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">TDD Sample App</string>
+    <string name="you_clicked">You clicked %1$s</string>
+    <string name="items_title">Items (%1$d)</string>
+    <string name="enter_number">Enter number</string>
+    <string name="go">Go</string>
+</resources>
